@@ -1,0 +1,66 @@
+{
+  "seeds": [
+    501,
+    502,
+    503,
+    504,
+    505,
+    506,
+    507,
+    508,
+    509,
+    510
+  ],
+  "scenario": {
+    "arrival_rate_per_min": 0.5,
+    "traffic": true,
+    "episode_duration_min": 240.0,
+    "decision_interval_min": 1.0,
+    "max_wait_time_min": 20.0
+  },
+  "configurations": [
+    {
+      "name": "Random",
+      "policy": "Random",
+      "variant": null,
+      "checkpoint": null
+    },
+    {
+      "name": "Nearest Taxi",
+      "policy": "Nearest Taxi",
+      "variant": null,
+      "checkpoint": null
+    },
+    {
+      "name": "Q-Learning (original)",
+      "policy": "Q-Learning",
+      "variant": "Original",
+      "checkpoint": "q_learning_seed123_ep60.json"
+    },
+    {
+      "name": "Q-Learning (refined)",
+      "policy": "Q-Learning",
+      "variant": "Refined",
+      "checkpoint": "q_learning_refined_seed123.json"
+    },
+    {
+      "name": "DQN (original)",
+      "policy": "DQN",
+      "variant": "Original",
+      "checkpoint": "dqn_seed123_ep60.pt"
+    },
+    {
+      "name": "DQN (refined)",
+      "policy": "DQN",
+      "variant": "Refined",
+      "checkpoint": "dqn_refined_seed123.pt"
+    }
+  ],
+  "checkpoint_sha256": {
+    "models/q_learning/q_learning_seed123_ep60.json": "99549AFFCA8A16AF13119EA1B9D474D67E903FB4BC51A8789958695E1CE77B37",
+    "models/q_learning/q_learning_refined_seed123.json": "5843FFED6DD6908B265F2B12C76EC5D180301D9B3406FFB848F12C14764FBA23",
+    "models/dqn/dqn_seed123_ep60.pt": "1677B70DCCB83BBE869DCF48AD30CC471B2B1F0362214E6FC82434BB81B7AD6B",
+    "models/dqn/dqn_refined_seed123.pt": "68FE816D88476CFFBF6B1CF1BC0FC04FC8EBDD7FEDF304EC4EE2475EFAF013CB"
+  },
+  "episodes": 60
+}

@@ -1,0 +1,61 @@
+configuration,policy,variant,checkpoint,seed,steps,total_reward,total_requests,completed_trips,cancelled_requests,pending_requests,average_waiting_time_min,average_journey_time_min,fleet_total_distance_km,fleet_empty_distance_km,fleet_occupied_distance_km,fleet_utilisation,operating_cost,model_unchanged
+Random,Random,,,501,240,-2861.375,123,14,99,10,28.714286,18.071429,909.583333,804.583333,105.0,0.115437,454.791667,
+Nearest Taxi,Nearest Taxi,,,501,240,-1821.166667,123,73,32,18,26.712329,15.438356,967.0,454.666667,512.333333,0.529817,483.5,
+Q-Learning (original),Q-Learning,Original,q_learning_seed123_ep60.json,501,240,-2640.375,123,29,82,12,30.103448,15.862069,918.25,718.25,200.0,0.217806,459.125,True
+Q-Learning (refined),Q-Learning,Refined,q_learning_refined_seed123.json,501,240,-2545.166667,123,7,102,14,23.857143,16.428571,641.0,576.166667,64.833333,0.101144,320.5,True
+DQN (original),DQN,Original,dqn_seed123_ep60.pt,501,240,-1752.5,123,0,113,10,,,1.0,1.0,0.0,0.0,0.5,True
+DQN (refined),DQN,Refined,dqn_refined_seed123.pt,501,240,-1751.0,123,0,113,10,,,0.0,0.0,0.0,0.0,0.0,True
+Random,Random,,,502,240,-2700.25,120,14,97,9,26.5,16.0,836.5,739.0,97.5,0.116557,418.25,
+Nearest Taxi,Nearest Taxi,,,502,240,-1893.916667,120,68,34,18,27.117647,16.0,960.833333,487.5,473.333333,0.492628,480.416667,
+Q-Learning (original),Q-Learning,Original,q_learning_seed123_ep60.json,502,240,-2312.083333,120,23,83,14,26.478261,13.695652,690.833333,537.166667,153.666667,0.222437,345.416667,True
+Q-Learning (refined),Q-Learning,Refined,q_learning_refined_seed123.json,502,240,-2337.5,120,9,103,8,20.777778,15.444444,544.0,486.0,58.0,0.106618,272.0,True
+DQN (original),DQN,Original,dqn_seed123_ep60.pt,502,240,-1718.5,120,0,112,8,,,5.0,5.0,0.0,0.0,2.5,True
+DQN (refined),DQN,Refined,dqn_refined_seed123.pt,502,240,-1711.0,120,0,112,8,,,0.0,0.0,0.0,0.0,0.0,True
+Random,Random,,,503,240,-2712.916667,116,10,96,10,26.7,18.5,848.833333,773.5,75.333333,0.088749,424.416667,
+Nearest Taxi,Nearest Taxi,,,503,240,-1818.75,116,68,32,16,27.720588,16.338235,958.833333,469.833333,489.0,0.509995,479.416667,
+Q-Learning (original),Q-Learning,Original,q_learning_seed123_ep60.json,503,240,-2430.25,116,16,90,10,31.1875,18.0625,713.166667,592.166667,121.0,0.169666,356.583333,True
+Q-Learning (refined),Q-Learning,Refined,q_learning_refined_seed123.json,503,240,-2666.583333,116,9,96,11,22.0,20.666667,828.166667,746.5,81.666667,0.098611,414.083333,True
+DQN (original),DQN,Original,dqn_seed123_ep60.pt,503,240,-1630.5,116,0,107,9,,,1.0,1.0,0.0,0.0,0.5,True
+DQN (refined),DQN,Refined,dqn_refined_seed123.pt,503,240,-1620.0,116,1,106,9,12.0,18.0,12.0,4.0,8.0,0.666667,6.0,True
+Random,Random,,,504,240,-2885.75,130,4,112,14,25.0,21.5,779.833333,743.833333,36.0,0.046164,389.916667,
+Nearest Taxi,Nearest Taxi,,,504,240,-1861.625,130,72,37,21,25.972222,15.805556,951.75,452.25,499.5,0.524823,475.875,
+Q-Learning (original),Q-Learning,Original,q_learning_seed123_ep60.json,504,240,-2440.625,130,5,111,14,24.4,14.0,489.083333,458.083333,31.0,0.063384,244.541667,True
+Q-Learning (refined),Q-Learning,Refined,q_learning_refined_seed123.json,504,240,-2475.75,130,7,109,14,21.714286,12.428571,540.5,502.5,38.0,0.070305,270.25,True
+DQN (original),DQN,Original,dqn_seed123_ep60.pt,504,240,-1803.5,130,0,116,14,,,1.0,1.0,0.0,0.0,0.5,True
+DQN (refined),DQN,Refined,dqn_refined_seed123.pt,504,240,-1792.0,130,1,115,14,14.0,8.0,8.0,4.0,4.0,0.5,4.0,True
+Random,Random,,,505,240,-2875.75,117,11,102,4,30.818182,14.818182,888.5,818.5,70.0,0.078784,444.25,
+Nearest Taxi,Nearest Taxi,,,505,240,-1980.75,117,71,33,13,29.0,14.676056,970.5,519.0,451.5,0.465224,485.25,
+Q-Learning (original),Q-Learning,Original,q_learning_seed123_ep60.json,505,240,-2421.75,117,9,103,5,25.777778,9.444444,569.166667,531.666667,37.5,0.065886,284.583333,True
+Q-Learning (refined),Q-Learning,Refined,q_learning_refined_seed123.json,505,240,-2464.625,117,10,100,7,28.2,13.7,609.75,546.75,63.0,0.103321,304.875,True
+DQN (original),DQN,Original,dqn_seed123_ep60.pt,505,240,-1720.0,117,0,113,4,,,1.0,1.0,0.0,0.0,0.5,True
+DQN (refined),DQN,Refined,dqn_refined_seed123.pt,505,240,-1724.5,117,2,111,4,21.5,26.0,37.0,16.0,21.0,0.567568,18.5,True
+Random,Random,,,506,240,-2774.0,120,7,106,7,25.571429,11.857143,774.666667,739.666667,35.0,0.045181,387.333333,
+Nearest Taxi,Nearest Taxi,,,506,240,-1843.208333,120,71,39,10,26.788732,15.802817,976.583333,468.916667,507.666667,0.51984,488.291667,
+Q-Learning (original),Q-Learning,Original,q_learning_seed123_ep60.json,506,240,-2559.75,120,19,94,7,28.473684,14.263158,760.833333,644.833333,116.0,0.152464,380.416667,True
+Q-Learning (refined),Q-Learning,Refined,q_learning_refined_seed123.json,506,240,-2548.75,120,3,110,7,27.666667,11.666667,576.5,561.5,15.0,0.026019,288.25,True
+DQN (original),DQN,Original,dqn_seed123_ep60.pt,506,240,-1738.5,120,0,114,6,,,1.0,1.0,0.0,0.0,0.5,True
+DQN (refined),DQN,Refined,dqn_refined_seed123.pt,506,240,-1737.0,120,0,114,6,,,0.0,0.0,0.0,0.0,0.0,True
+Random,Random,,,507,240,-2719.25,119,14,97,8,25.357143,16.285714,862.166667,768.166667,94.0,0.109028,431.083333,
+Nearest Taxi,Nearest Taxi,,,507,240,-1868.291667,119,71,32,16,27.802817,15.408451,958.75,494.416667,464.333333,0.484311,479.375,
+Q-Learning (original),Q-Learning,Original,q_learning_seed123_ep60.json,507,240,-2450.75,119,27,84,8,28.592593,18.518519,838.166667,628.166667,210.0,0.250547,419.083333,True
+Q-Learning (refined),Q-Learning,Refined,q_learning_refined_seed123.json,507,240,-2664.916667,119,13,96,10,29.0,16.307692,801.5,707.166667,94.333333,0.117696,400.75,True
+DQN (original),DQN,Original,dqn_seed123_ep60.pt,507,240,-1694.0,119,0,111,8,,,1.0,1.0,0.0,0.0,0.5,True
+DQN (refined),DQN,Refined,dqn_refined_seed123.pt,507,240,-1675.0,119,1,110,8,6.0,6.0,5.0,2.0,3.0,0.6,2.5,True
+Random,Random,,,508,240,-2601.25,101,11,79,11,27.818182,17.727273,918.5,832.5,86.0,0.093631,459.25,
+Nearest Taxi,Nearest Taxi,,,508,240,-1527.791667,101,66,16,19,24.80303,16.5,940.083333,452.75,487.333333,0.518394,470.041667,
+Q-Learning (original),Q-Learning,Original,q_learning_seed123_ep60.json,508,240,-2345.625,101,22,66,13,26.318182,15.136364,881.083333,740.083333,141.0,0.16003,440.541667,True
+Q-Learning (refined),Q-Learning,Refined,q_learning_refined_seed123.json,508,240,-2216.875,101,20,70,11,26.8,13.6,751.25,636.25,115.0,0.153078,375.625,True
+DQN (original),DQN,Original,dqn_seed123_ep60.pt,508,240,-1435.0,101,0,91,10,,,1.0,1.0,0.0,0.0,0.5,True
+DQN (refined),DQN,Refined,dqn_refined_seed123.pt,508,240,-1433.5,101,0,91,10,,,0.0,0.0,0.0,0.0,0.0,True
+Random,Random,,,509,240,-2948.75,119,8,101,10,28.25,14.625,933.166667,886.166667,47.0,0.050366,466.583333,
+Nearest Taxi,Nearest Taxi,,,509,240,-1720.708333,119,72,31,16,25.125,15.930556,943.916667,456.75,487.166667,0.516112,471.958333,
+Q-Learning (original),Q-Learning,Original,q_learning_seed123_ep60.json,509,240,-2485.5,119,14,95,10,29.785714,15.571429,689.666667,596.166667,93.5,0.135573,344.833333,True
+Q-Learning (refined),Q-Learning,Refined,q_learning_refined_seed123.json,509,240,-2505.25,119,12,97,10,27.916667,17.666667,694.5,608.5,86.0,0.12383,347.25,True
+DQN (original),DQN,Original,dqn_seed123_ep60.pt,509,240,-1689.5,119,0,110,9,,,1.0,1.0,0.0,0.0,0.5,True
+DQN (refined),DQN,Refined,dqn_refined_seed123.pt,509,240,-1688.0,119,0,110,9,,,0.0,0.0,0.0,0.0,0.0,True
+Random,Random,,,510,240,-2732.875,111,12,85,14,30.25,16.75,941.583333,850.583333,91.0,0.096646,470.791667,
+Nearest Taxi,Nearest Taxi,,,510,240,-1632.0,111,68,21,22,25.205882,17.220588,967.5,458.75,508.75,0.52584,483.75,
+Q-Learning (original),Q-Learning,Original,q_learning_seed123_ep60.json,510,240,-2266.0,111,14,84,13,27.428571,15.5,656.0,564.0,92.0,0.140244,328.0,True
+Q-Learning (refined),Q-Learning,Refined,q_learning_refined_seed123.json,510,240,-2738.5,111,9,89,13,30.333333,15.111111,900.666667,844.666667,56.0,0.062176,450.333333,True
+DQN (original),DQN,Original,dqn_seed123_ep60.pt,510,240,-1533.5,111,0,98,13,,,1.0,1.0,0.0,0.0,0.5,True
+DQN (refined),DQN,Refined,dqn_refined_seed123.pt,510,240,-1513.5,111,2,96,13,11.5,14.0,22.0,9.0,13.0,0.590909,11.0,True

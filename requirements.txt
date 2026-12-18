@@ -1,0 +1,13 @@
+# Phase 1 dependencies (City Map and Routing).
+# Additional project dependencies are added in later phases.
+networkx>=3.0
+numpy>=1.24
+pytest>=8.0
+
+# Phase 6 dependency (Deep Q-Network).
+# Install the CPU wheel matching the platform, e.g.:
+#   python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.0
+
+# Phase 7 dependency (Streamlit application).
+streamlit>=1.30

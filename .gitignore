@@ -1,0 +1,27 @@
+# Secrets and environment files
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+secrets*
+*.db
+*.sqlite3
+*.log
+
+# Virtual environments
+.venv/
+venv/
+
+# Node modules
+node_modules/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Build artifacts
+dist/
+build/
+*.zip
